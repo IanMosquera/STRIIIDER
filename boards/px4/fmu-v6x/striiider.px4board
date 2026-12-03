@@ -7,4 +7,5 @@ CONFIG_DRIVERS_CAMERA_CAPTURE=n              # camera feedback
 CONFIG_DRIVERS_CAMERA_TRIGGER=n              # camera triggering
 CONFIG_MODULES_UUV_ATT_CONTROL=n             # underwater-vehicle control
 CONFIG_MODULES_UUV_POS_CONTROL=n
+CONFIG_DRIVERS_AIRMAR_WX=y
 # CONFIG_COMMON_DISTANCE_SENSOR=n            # uncomment only if you use no rangefinder

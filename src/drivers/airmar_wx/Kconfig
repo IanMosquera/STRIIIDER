@@ -1,0 +1,5 @@
+menuconfig DRIVERS_AIRMAR_WX
+	bool "airmar_wx"
+	default n
+	---help---
+		Driver for the Airmar 200WX WeatherStation

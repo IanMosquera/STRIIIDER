@@ -1,0 +1,6 @@
+module_name: My UART Sensor
+serial_config:
+    - command: airmar_wx start -d ${SERIAL_DEV} -b 4800
+      port_config_param:
+        name: SENS_AIRMAR_CFG
+        group: Sensors
